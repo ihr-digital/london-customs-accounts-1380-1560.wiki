@@ -1,6 +1,7 @@
 Every number in this wiki was measured from the data published in this repository, not
-copied from prose. All were measured on **5 October 2026** (they were first measured
-on 22 September 2026, and re-measured together on 5 October).
+copied from prose. All were re-measured together on **5 October 2026**. The one
+exception is the persistent-identifier check on [Getting the data](Getting-the-data),
+which was made live on 22 September 2026.
 
 | Figure | Measured from |
 |---|---|
