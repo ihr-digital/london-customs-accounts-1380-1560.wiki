@@ -17,8 +17,7 @@ for the repository does not tell the whole story:
 The authoritative statement is in the repository
 [README](https://github.com/ihr-digital/london-customs-accounts-1380-1560#status-and-licence)
 and the `LICENSE` files. **Read it before redistributing anything**, because the
-underlying transcripts are not the project's to relicense. (The README predates Jenks's
-grant of 3 October 2026 and is being brought into line with it.)
+underlying transcripts are not the project's to relicense.
 
 The glossary data file carried an embedded licence statement of its own saying **CC
 BY-SA 4.0**, which contradicted the README, `LICENSE`, `CITATION.cff` and
