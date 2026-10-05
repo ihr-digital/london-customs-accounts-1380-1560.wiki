@@ -28,6 +28,7 @@ commodity identification.
 |---|---|
 | [About the edition](About-the-edition) | Whose transcriptions these are, what the corpus contains, and the gaps in it |
 | [What the data claims](What-the-data-claims) | Places, persons, commodities, quantities and money: what each field does and does not assert |
+| [What the data can and cannot support](What-the-data-can-and-cannot-support) | For anyone writing from the data: which questions it answers well, which need care, and a checklist before publishing a figure |
 | [Getting the data](Getting-the-data) | Exports from the site, whole-corpus files, and persistent URIs |
 | [Vocabulary](Vocabulary) | *Lading*, *cargo*, *concept*, *qualifier*, *hans* and the rest, in the sense the project uses them |
 | [How to cite](How-to-cite) | The Zenodo DOI, and worked examples for a lading, a cargo and a concept |

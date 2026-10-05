@@ -2,6 +2,7 @@
 
 **Before you use the data**
 - [What the data claims](What-the-data-claims)
+- [What the data can and cannot support](What-the-data-can-and-cannot-support)
 - [About the edition](About-the-edition)
 
 **Using the data**

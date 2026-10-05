@@ -4,14 +4,21 @@ for the repository does not tell the whole story:
 - **Site code** (JavaScript, HTML, CSS) — MIT.
 - **Project-authored data** — CC BY 4.0, attributed to *Unlocking Upcycled Medieval
   Data (IHR / Universität Bamberg)*, citing the DOI of the release used.
-- **Material deriving from earlier editions and reference works** — not cleared.
+- **Stuart Jenks's transcriptions**, as reproduced in the datasets, **and all data
+  derived from them** — CC BY 4.0, granted by Stuart Jenks on 3 October 2026. Attribute
+  in the words he asked for: *"Derived from Stuart Jenks's transcriptions of the London
+  customs accounts and the Tudor books of rates. Licensed CC BY 4.0."* This does not
+  cover the printed and online editions as publications, or what the publisher holds in
+  them (typesetting, page images, introductions).
+- **Material deriving from other earlier editions and reference works** — not cleared.
   Until a file is published with its rights position stated, no permission to reuse it
   is granted or implied.
 
 The authoritative statement is in the repository
 [README](https://github.com/ihr-digital/london-customs-accounts-1380-1560#status-and-licence)
 and the `LICENSE` files. **Read it before redistributing anything**, because the
-underlying transcripts are not the project's to relicense.
+underlying transcripts are not the project's to relicense. (The README predates Jenks's
+grant of 3 October 2026 and is being brought into line with it.)
 
 The glossary data file carried an embedded licence statement of its own saying **CC
 BY-SA 4.0**, which contradicted the README, `LICENSE`, `CITATION.cff` and

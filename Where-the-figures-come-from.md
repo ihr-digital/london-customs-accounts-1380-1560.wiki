@@ -9,6 +9,7 @@ Every number in this wiki was measured from the data published in this repositor
 | Glossary concepts and spelling forms | `docs/data/glossary_data.json` |
 | Person groups, mentions, single-mention share | `docs/data/name_index.json.gz` |
 | Cargo records and commodity rows | `docs/data/records/*.json.gz` |
+| Figures on [What the data can and cannot support](What-the-data-can-and-cannot-support) (measured 5 October 2026) | the ladings and cargo-record files above |
 | Persistent identifier behaviour | live requests to `https://w3id.org/mlca/` |
 
 Figures published elsewhere in the project's own materials disagree with some of these,
