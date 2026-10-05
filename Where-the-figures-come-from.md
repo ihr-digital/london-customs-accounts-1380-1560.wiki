@@ -1,6 +1,7 @@
 Every number in this wiki was measured from the data published in this repository, not
-copied from prose. Most were measured on **22 September 2026**; [About the edition](About-the-edition)
-and [What the data can and cannot support](What-the-data-can-and-cannot-support) were
+copied from prose. Most were measured on **22 September 2026**; [About the edition](About-the-edition),
+[What the data claims](What-the-data-claims) and
+[What the data can and cannot support](What-the-data-can-and-cannot-support) were
 measured on **5 October 2026**, and say so.
 
 | Figure | Measured from |

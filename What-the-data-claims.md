@@ -32,13 +32,13 @@ apart. No human has reviewed and merged names across different spellings.
 
 What that means in practice:
 
-- **68.2%** of the 111,964 person groups contain exactly one mention. A "person" in
+- **68.4%** of the 120,099 person groups contain exactly one mention. A "person" in
   this data is very often a single attestation, not a reconstructed career.
 - Two spellings of the same man will normally sit in two different groups. The
   **Name Clusters** page exists so you can see which forms the project judges
   similar, and judge for yourself whether a person filter is catching everything.
 - Conversely, one group may hold two men who shared a name in the same period.
-- **92.8%** of the 506,120 personal-name annotations resolve to a person group; the
+- **99.4%** of the 517,234 personal-name annotations resolve to a person group; the
   rest are not clickable, and an unclickable name is an honest "we could not resolve
   this", not an error to work around.
 
@@ -53,10 +53,10 @@ act of interpretation: some identifications are exact, some are deliberately rec
 as *close* or *broader* matches, some are flagged uncertain, and a standing
 **Unidentified** grouping holds the concepts nobody has yet been able to place.
 
-- Of **316,272** commodity annotations in the corpus, **310,140** matched a glossary
-  form exactly and **6,132** matched fuzzily. A fuzzy match is a suggestion that has
+- Of **312,158** commodity annotations in the corpus, **307,269** matched a glossary
+  form exactly and **4,889** matched fuzzily. A fuzzy match is a suggestion that has
   not been individually confirmed.
-- **96.4%** of cargos (204,652 of 212,196) carry at least one commodity annotation.
+- **96.5%** of cargos (208,224 of 215,810) carry at least one commodity annotation.
   The remainder carry none — usually text the parser could not claim.
 - Words the annotator did not claim are simply left unhighlighted. Unhighlighted text
   is *unclaimed*, not *meaningless*.
@@ -71,8 +71,8 @@ own page, which records the identifiers, the match type and the reasoning.
 
 Cargo records break a consignment into rows: a commodity, its quantity, the measure it
 was counted or weighed in, its qualifiers and its concept, inside a frame of merchant,
-shipmaster and ship. There is one such record for each of the 212,196 cargos,
-carrying **324,907** commodity rows in all.
+shipmaster and ship. There is one such record for each of the 215,810 cargos,
+carrying **320,915** commodity rows in all.
 
 **Values are read from the transcript and converted arithmetically where the text
 allows; they carry no judgement about what the goods were worth.** A sum given in
@@ -80,3 +80,6 @@ pounds, shillings and pence may therefore also appear as a number of pence, but 
 arithmetic on what the clerk wrote, not an estimate of value, a conversion to any other
 currency, or an adjustment for anything. Where the text does not state a figure, none
 is supplied.
+
+<sub>Figures on this page were re-measured on 5 October 2026; see
+[Where the figures come from](Where-the-figures-come-from).</sub>
