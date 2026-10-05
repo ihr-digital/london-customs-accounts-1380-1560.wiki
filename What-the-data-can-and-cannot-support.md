@@ -177,7 +177,7 @@ is a hypothesis* on [What the data claims](What-the-data-claims#a-shared-person-
 more than nine in ten of those are in a single register of 1546–47 (file IV-20), which
 names 395 mercers and 109 grocers.
 
-**What to do.** These accounts alone cannot give a picture of occupations over time; see §4.
+**What to do.** These accounts alone cannot give a picture of occupations over time.
 
 ### i. Places
 
@@ -194,33 +194,7 @@ and whether it is flagged as doubtful.
 
 ---
 
-## 4. Occupational structure
-
-The customs accounts do not record the occupational structure of London or of England,
-and the few stated occupations (§3h) are far too few to measure it. The goods that passed
-through the port can at most **hint** at the trades behind them — a rise in imported dyes
-may suggest something about cloth-finishing — but any such inference should be presented
-as a suggestion, never as a measurement of who was employed in what.
-
-## 5. Linking to other sources: the example of CP40
-
-The public **Mackman–Stevens index** of the plea rolls of the Court of Common Pleas (CP40,
-1399–1500, on British History Online) is free to use with citation, and is an obvious
-partner for the customs data. Two things to bear in mind:
-
-- CP40 records **people who went to law**, not a cross-section of the population. Traders
-  and townspeople are over-represented compared with those who worked the land, so it shows
-  *where* trades were found better than *in what proportion*.
-- The index is thin outside the larger towns.
-
-**Linking individuals between sources** — saying that a merchant in the customs accounts is
-the same man as a litigant in CP40, or anyone in any other record — needs particular care.
-There is no shared identifier, spellings vary, common names abound, and the customs
-"persons" are themselves automatic groupings (§3g). **A matching name is not an
-identification.** Any linkage should say how matches were made, and should be checked by
-hand against a sample before its results are relied on.
-
-## 6. Licence, attribution and images
+## 4. Licence, attribution and images
 
 - **Licence.** Stuart Jenks has granted a **CC BY 4.0** licence on his transcriptions, as
   reproduced in the project's datasets, and on all data derived from them. Anyone may reuse
@@ -241,7 +215,7 @@ The full position, component by component, is on [Licence and reuse](Licence-and
 
 ---
 
-## 7. Before you publish a figure: a checklist
+## 5. Before you publish a figure: a checklist
 
 Each question below refers back to the section that explains it.
 
@@ -262,10 +236,8 @@ Each question below refers back to the section that explains it.
 7. **Can a reader check it?** Give the date you took the data, and the web address of any
    lading or cargo a specific claim depends on (for example
    `https://w3id.org/mlca/4-11-A-0093`). See [How to cite](How-to-cite).
-8. **Linking to other records?** If you matched people to another source such as CP40, have
-   you described the matching method and checked it by hand against a sample? (§5)
-9. **Attribution.** Have you credited Stuart Jenks's transcriptions under CC BY 4.0, using
-   the wording in §6? (§6)
+8. **Attribution.** Have you credited Stuart Jenks's transcriptions under CC BY 4.0, using
+   the wording in §4?
 
 ---
 
