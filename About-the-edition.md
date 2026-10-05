@@ -18,20 +18,20 @@ argument:
 
 ## What is in the corpus, and what is not
 
-Measured from the published data on 22 September 2026 (see
+Measured from the published data on 5 October 2026 (see
 [Where the figures come from](Where-the-figures-come-from)):
 
 | | |
 |---|---|
-| Ladings | **33,548** |
-| Cargos (individual consignments within ladings) | **212,196** |
+| Ladings | **33,742** |
+| Cargos (individual consignments within ladings) | **215,810** |
 | Source account-book files | **46** |
 | Volumes represented | **I–IV** |
-| Date span of dated ladings | **1380–1557** |
+| Date span of dated ladings | **1380–1559** |
 | Ladings carrying no date at all | **90** |
-| Commodity concepts in the glossary | **2,452** |
-| Spelling forms recorded across those concepts | **19,414** |
-| Person groups in the name index | **111,964**, over **248,475** name mentions |
+| Commodity concepts in the glossary | **2,455** |
+| Spelling forms recorded across those concepts | **19,634** |
+| Person groups in the name index | **120,099**, over **267,408** name mentions |
 
 Coverage by volume:
 
@@ -40,11 +40,11 @@ Coverage by volume:
 | I | 3 | 2,344 | 1380–1398 |
 | II | 12 | 5,460 | 1400–1461 |
 | III | 6 | 3,467 | 1461–1485 |
-| IV | 25 | 22,277 | 1487–1557 |
+| IV | 25 | 22,471 | 1487–1559 |
 
 **This is not a continuous series.** The London particular accounts survive
-unevenly. Two-thirds of the ladings here (22,277 of 33,548) come from Volume IV
-alone; of the 178 years between 1380 and 1557, **133 have at least one lading and 45
+unevenly. Two-thirds of the ladings here (22,471 of 33,742) come from Volume IV
+alone; of the 180 years between 1380 and 1559, **134 have at least one lading and 46
 have none**, and the longest unbroken silence runs from 1413 to 1419. Nor is a year
 with ladings necessarily a full year. Any count of ships, merchants or goods per year is a
 count of *what survives and has been transcribed*, never of what passed through the
