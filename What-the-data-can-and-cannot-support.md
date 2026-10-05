@@ -242,5 +242,4 @@ Each question below refers back to the section that explains it.
 ---
 
 <sub>Figures on this page were measured on 5 October 2026 from the files listed on
-[Where the figures come from](Where-the-figures-come-from); they are a little newer than
-those elsewhere in this wiki, which were measured on 22 September.</sub>
+[Where the figures come from](Where-the-figures-come-from).</sub>

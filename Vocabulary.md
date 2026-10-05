@@ -48,7 +48,7 @@ formed, so it is part of the identity, not a separate attribute.
 
 **Hans** — a merchant trading under the privileges of the Hanse: a third standing
 beside denizen and stranger, and recorded because it bore on what was owed. It is the
-fourth commonest status in the corpus, on 9,121 cargos, with *Hanse* (84) and *Hansse*
+fourth commonest status in the corpus, on 9,133 cargos, with *Hanse* (84) and *Hansse*
 (2) as further spellings.
 
 > **Watch for this one.** *Hans* is also a common forename in these accounts, and both

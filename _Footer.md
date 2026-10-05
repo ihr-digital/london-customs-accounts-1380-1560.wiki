@@ -6,4 +6,4 @@ Cite as [doi:10.5281/zenodo.22709785](https://doi.org/10.5281/zenodo.22709785) Â
 Project-authored data and data derived from Stuart Jenks's transcriptions CC BY 4.0, site code MIT; see [Licence and reuse](Licence-and-reuse) Â·
 [Report an error](https://github.com/ihr-digital/london-customs-accounts-1380-1560/issues)
 
-<sub>Figures in this wiki were measured on 22 September 2026, except where a page says they were re-measured on 5 October 2026. Project funding ends in March 2027, after which the wiki is expected to stand as it is rather than be maintained.</sub>
+<sub>Figures in this wiki were measured on 5 October 2026. Project funding ends in March 2027, after which the wiki is expected to stand as it is rather than be maintained.</sub>
