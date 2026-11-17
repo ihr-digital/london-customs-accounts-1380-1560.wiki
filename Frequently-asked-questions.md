@@ -7,7 +7,7 @@ the others. -->
 ## Is this every ship that came into London?
 
 No. It is what survives and has been transcribed, and the series is far from
-continuous: 45 of the 178 years between 1380 and 1557 have no ladings at all. See
+continuous: 31 of the 180 years between 1380 and 1559 have no ladings at all (46 if the alien-wine accounts, which record one customs only, are set aside). See
 [About the edition](About-the-edition).
 
 ## Does "Holland cloth" mean the cloth came from Holland?
@@ -29,7 +29,7 @@ has a persistent URI. See [Getting the data](Getting-the-data), then
 
 ## Why doesn't the Zenodo record contain any data?
 
-The current version is deliberately empty while rights clearance is completed. See
+The current version is deliberately empty while rights clearance is completed (Stuart Jenks's transcriptions were cleared on 3 October 2026; material from other earlier editions has not been). See
 [How to cite](How-to-cite) and [Data releases](Data-releases).
 
 <!-- TODO: more questions. -->

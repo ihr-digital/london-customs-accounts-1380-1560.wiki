@@ -22,8 +22,8 @@ These are in the repository under `docs/data/`:
 
 | File | What it holds |
 |---|---|
-| `ladings/<volume>.json.gz` | 46 files, one per account book: the ladings, their cargos, and every annotation |
-| `records/<volume>.json.gz` | The structured cargo records (commodity, quantity, measure, qualifiers, concept) |
+| `ladings/<volume>.json.gz` | 47 files, one per account book: the ladings, their cargos, and every annotation |
+| `records/<volume>.json.gz` | 47 files: the structured cargo records (commodity, quantity, measure, qualifiers, concept) |
 | `glossary_data.json` | The commodity glossary: concepts, spelling forms, qualifiers, identifiers, groupings |
 | `geo/*.geojson` | The corpus gazetteer and the other map layers |
 | `enrolled/` | The enrolled-accounts totals used by the Chart |

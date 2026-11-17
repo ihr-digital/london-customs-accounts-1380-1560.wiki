@@ -34,4 +34,7 @@ commodity identification.
 | [How to cite](How-to-cite) | The Zenodo DOI, and worked examples for a lading, a cargo and a concept |
 | [Licence and reuse](Licence-and-reuse) | What you may reuse, under which licence, and what is not yet cleared |
 | [Reporting errors](Reporting-errors) | How to tell us something is wrong, and what to expect when you do |
+| [Latin in the accounts](Latin-in-the-accounts) | The set formulae of an entry (*De*, *pro*, *Precii*, *in navi*…) and how the annotations divide the text; a stub, still to be extended |
+| [Frequently asked questions](Frequently-asked-questions) | Short answers, each pointing to the page that gives it in full; a stub |
+| [Data releases](Data-releases) | The deposited Zenodo releases and what each contains |
 | [Where the figures come from](Where-the-figures-come-from) | The file and date behind every number in this wiki |

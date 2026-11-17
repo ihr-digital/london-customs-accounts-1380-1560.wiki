@@ -22,15 +22,15 @@ The data has two parts, and it helps to keep them apart in your mind and in your
 citations.
 
 **The text of the accounts.** Everything starts from Stuart Jenks's transcriptions of
-the surviving London particular customs accounts, 1380–1560 (46 account-book files; see
+the surviving London particular customs accounts, 1380–1560 (47 account-book files; see
 [About the edition](About-the-edition)). The words are his. What the project has done is
 divide that text into **ladings** (a ship's entry in the account) and **cargos** (one
-merchant's goods within it): 33,742 ladings and 215,810 cargos at the time of writing.
+merchant's goods within it): 34,702 ladings and 216,794 cargos, as measured on 17 November 2026.
 
 **The project's categorisation and linkages.** On top of the text the project has added
 its own readings, made largely by computer and then checked and corrected by the team:
 
-- which **commodity** each phrase refers to, linked to a glossary of 2,453 concepts;
+- which **commodity** each phrase refers to, linked to a glossary of 2,474 concepts;
 - the **quantities**, **measures** and **values** written next to each item;
 - the **merchants** and **shipmasters** named, with an automatic grouping of mentions into
   possible persons, and their recorded **status** (denizen, alien, Hanse);
@@ -91,7 +91,8 @@ merchants and different goods. Adding them together can double-count.
 
 **Why.** Petty custom was paid by alien merchants on their goods; tunnage and poundage was
 paid by all merchants, on wine by the tun and on most other goods by value; the wool custom
-was paid on wool by the sack. The same shipment can therefore be recorded in two accounts.
+was paid on wool by the sack. The butler's accounts of the New Customs on alien wine
+(IV-26, 1378–1487) are a further, separate account. The same shipment can therefore be recorded in two accounts.
 For example, Lopi de Ogarte's 1,630 bags of alum, valued at £1,630, appear in the petty
 custom account ([4-11-A-0093](https://w3id.org/mlca/4-11-A-0093)) and again in the
 tunnage and poundage account ([4-11-B-0021](https://w3id.org/mlca/4-11-B-0021)) in
@@ -117,7 +118,7 @@ tell different stories, report both — the difference is often interesting in i
 
 **Why.** They are the officials' valuations for tax purposes, often conventional (round
 sums, standard rates per piece) rather than what the goods would have fetched. Often a
-single value covers several different goods in one cargo: around 46% of all declared value
+single value covers several different goods in one cargo: roughly 40% of all declared value
 is of this kind, and it cannot be split between the goods without an assumption. Some
 goods are hardly valued at all: the wool custom was charged by quantity, and none of its
 32,651 cargos carries a value; wine paid tunnage by the tun rather than by its worth.
@@ -241,5 +242,5 @@ Each question below refers back to the section that explains it.
 
 ---
 
-<sub>Figures on this page were measured on 5 October 2026 from the files listed on
+<sub>Figures on this page were measured on 17 November 2026 from the files listed on
 [Where the figures come from](Where-the-figures-come-from).</sub>

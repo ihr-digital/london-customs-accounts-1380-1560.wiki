@@ -50,7 +50,7 @@ transcriptions, and a reader checking your reading needs the edition, not only t
 database:
 
 > Jenks, S. (ed.), *The London Customs Accounts*, vol. II-4. [Cite the volume in the
-> form your publisher uses; the wiki gives the volume and folio for every lading.]
+> form your publisher uses; the site gives, for every lading, its page in Jenks's edition.]
 
 **A commodity concept**, where you are relying on the project's identification of a
 commodity rather than on a transaction:
