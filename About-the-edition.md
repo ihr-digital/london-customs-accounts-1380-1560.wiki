@@ -29,6 +29,7 @@ Measured from the published data on 17 November 2026 (see
 | Volumes represented | **I–IV** (the wine accounts, IV-26, are filed under IV) |
 | Date span of dated ladings | **1378–1559** |
 | Ladings carrying no date at all | **105** |
+| Ladings with a placeholder date (`0000-01-01`, qualifier "date unknown") | **43** |
 | Commodity concepts in the glossary | **2,474** |
 | Spelling forms recorded across those concepts | **19,938** |
 | Person groups in the name index | **121,101**, over **268,575** name mentions |

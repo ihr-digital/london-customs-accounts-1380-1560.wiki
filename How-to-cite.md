@@ -11,9 +11,11 @@ and GitHub's **Cite this repository** button reads it.
 **Two things to know before you cite:**
 
 1. The current Zenodo version (`0.0.0-beta`) deliberately **contains no data files**.
-   It exists to establish the identifier and the authorship record while rights
-   clearance is completed. Cite it where you are referring to the project and its
-   team; cite a later version where you are referring to data. If you used data
+   It was deposited to establish the identifier and the authorship record before the
+   data was released; Stuart Jenks's licence has since been granted (see
+   [Licence and reuse](Licence-and-reuse)), and the data follows in a later version.
+   Cite `0.0.0-beta` where you are referring to the project and its team; cite a
+   later version where you are referring to data. If you used data
    downloaded from the site today, say so and give the date of access, because the
    data on the site moves ahead of the deposited releases.
 2. Where you are pointing at a single record rather than the dataset, quote its

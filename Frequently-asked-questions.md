@@ -29,7 +29,7 @@ has a persistent URI. See [Getting the data](Getting-the-data), then
 
 ## Why doesn't the Zenodo record contain any data?
 
-The current version is deliberately empty while rights clearance is completed (Stuart Jenks's transcriptions were cleared on 3 October 2026; material from other earlier editions has not been). See
+The current version (`0.0.0-beta`) was deposited to establish the identifier and the authorship record before the data was released, so it holds no data files. Stuart Jenks's licence (CC BY 4.0, granted 3 October 2026) now covers the transcriptions and the data derived from them, and the data follows in a later version; material from other earlier editions is released only once its rights are cleared. See
 [How to cite](How-to-cite) and [Data releases](Data-releases).
 
 <!-- TODO: more questions. -->
