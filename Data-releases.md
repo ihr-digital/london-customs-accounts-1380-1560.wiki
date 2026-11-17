@@ -37,7 +37,7 @@ page will give its version, date, version DOI and measured figures when it is de
 - **Released:** 11 September 2026 (the date recorded in `CITATION.cff`)
 - **Concept DOI** (always resolves to the latest version):
   [10.5281/zenodo.22709785](https://doi.org/10.5281/zenodo.22709785)
-- **Version DOI:** shown on the Zenodo record's page, under *Versions*
+- **Version DOI:** [10.5281/zenodo.22709786](https://doi.org/10.5281/zenodo.22709786)
 - **Contains no data files.** It was deposited to establish the identifier and the authorship
   record before the data was released. Cite it when you refer to the project and its team.
   Cite a later version when you refer to the data.
